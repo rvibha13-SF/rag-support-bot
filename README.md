@@ -16,6 +16,17 @@ A small RAG (Retrieval-Augmented Generation) project that answers customer suppo
 - sentence-transformers (MiniLM)
 - Google Gemini API
 
+
+## How to run
+
+1. Create a virtual environment: `python -m venv .venv`
+2. Activate it: `.venv\Scripts\Activate.ps1`
+3. Install the libraries: `pip install -r requirements.txt`
+4. Create a `.env` file with `GOOGLE_API_KEY=your-key`
+5. Run: `python rag_bot.py`
+
+
+
 ## Credits
 
 Based on the RAG example by Srinivas Rao: https://github.com/srinipusuluri/rag_code_dec19. The answer model was changed from GPT-2 to Gemini.
